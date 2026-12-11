@@ -1,0 +1,4 @@
+# Register the Loomy provider without changing the profile's default model.
+- insert:
+    - id: dsh-connect-loomy
+      name: dsh-connect-loomy

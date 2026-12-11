@@ -1,0 +1,27 @@
+import { describe, expect, it } from 'vitest'
+import { CHECKIN_PATH, POOL_ACTIVATE_PATH, PREFS_PATH, POOL_RECORD_PATH, POOL_REMOVE_PATH, POOL_RENAME_PATH, POOL_TEST_PATH, REFRESH_PATH, STATUS_PATH } from '../src/web.js'
+import {
+  CHECKIN_PATH as CLIENT_CHECKIN,
+  PREFS_PATH as CLIENT_PREFS,
+  POOL_ACTIVATE_PATH as CLIENT_ACTIVATE,
+  POOL_RECORD_PATH as CLIENT_RECORD,
+  POOL_REMOVE_PATH as CLIENT_REMOVE,
+  POOL_RENAME_PATH as CLIENT_RENAME,
+  POOL_TEST_PATH as CLIENT_TEST,
+  REFRESH_PATH as CLIENT_REFRESH,
+  STATUS_PATH as CLIENT_STATUS,
+} from '../src/client/LoomyCard.js'
+
+describe('web routes', () => {
+  it('keeps the client and host spellings identical', () => {
+    expect(CLIENT_STATUS).toBe(STATUS_PATH)
+    expect(CLIENT_REFRESH).toBe(REFRESH_PATH)
+    expect(CLIENT_RECORD).toBe(POOL_RECORD_PATH)
+    expect(CLIENT_TEST).toBe(POOL_TEST_PATH)
+    expect(CLIENT_REMOVE).toBe(POOL_REMOVE_PATH)
+    expect(CLIENT_RENAME).toBe(POOL_RENAME_PATH)
+    expect(CLIENT_ACTIVATE).toBe(POOL_ACTIVATE_PATH)
+    expect(CLIENT_CHECKIN).toBe(CHECKIN_PATH)
+    expect(CLIENT_PREFS).toBe(PREFS_PATH)
+  })
+})
